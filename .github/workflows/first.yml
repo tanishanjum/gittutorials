@@ -10,23 +10,26 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: "Display Message"
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Starting Pipeline
         run: echo "Starting DevOps Practice"
 
-      - name: "Display Linux version"
+      - name: Display Linux version
         run: uname -a
 
-      - name: "Display current user"
+      - name: Display current user
         run: whoami
 
-      - name: "Display current directory"
+      - name: Display current directory
         run: pwd
 
-      - name: "List all files"
+      - name: List all files
         run: ls -la
 
-      - name: "Display Python version"
+      - name: Display Python version
         run: python3 --version
 
-      - name: "Pipeline Completed"
+      - name: Pipeline Completed
         run: echo "Pipeline Completed Successfully"
