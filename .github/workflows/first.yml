@@ -1,0 +1,30 @@
+name: Devops Learning Pipeline
+on:
+  push :
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Display Message"
+        run: echo "Starting Devops Practise"
+
+      - name: "Display linux version"
+        run: echo uname-a
+
+      - name: "Display current user"
+        run: echo "whoami"
+
+      - name: "Display current directory"
+        run: echo "pwd"
+
+      - name: "list all files"
+        run: echo "ls -la"
+
+      - name: "Display Python version"
+        run : echo "Python --version" 
+
+      - name: "Display Message"
+        run  : echo "Pipeline Completed Successfully"
